@@ -15,6 +15,7 @@ public class TodoStorage {
         this.file = file;
     }
 
+
     /** Loads all tasks from the file. */
     public List<Task> load() {
         List<Task> result = new ArrayList<>();

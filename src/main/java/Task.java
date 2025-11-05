@@ -17,6 +17,7 @@ public class Task {
         return description;
     }
 
+
     /** Returns true if the task is completed. */
     public boolean isCompleted() {
         return completed;
